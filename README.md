@@ -165,18 +165,6 @@ Grayscale images contain intensity values instead of three separate color channe
 # PYTHON PROGRAMMING:
 ## Code:
 ~~~
-~~~
-## Output:
-## Code:
-~~~
-~~~
-## Output:
-## Code:
-~~~
-~~~
-## Output:
-## Code:
-~~~
 
 import cv2
 import matplotlib.pyplot as plt
